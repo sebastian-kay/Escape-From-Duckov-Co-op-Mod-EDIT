@@ -1,7 +1,3 @@
-Klar! Hier ist die komplette README.md auf Deutsch, verständlich formuliert für Spieler ohne Vorwissen:
-
----
-
 
 <div align="center">
 
@@ -157,6 +153,14 @@ Hilfreich für eine schnelle Lösung ist, wenn ihr beim Melden Folgendes angebt:
 
 Die speziellen Multiplayer-Logs liegen im Spielstand-Ordner unter `CoopLogs`. Unter Windows standardmäßig hier: `%USERPROFILE%\AppData\LocalLow\TeamSoda\Duckov\CoopLogs`. `latest.log` enthält die aktuelle Sitzung, `previous.log` die vorherige. Beim jedem Spielstart werden die beiden Dateien überschrieben – mehr als diese zwei gibt es nicht.
 
+## 💡 Danksagung
+
+Ein großes Dankeschön an alle Entwickler und Tester, die dieses Projekt möglich gemacht haben:
+
+- **Neko17** — Hauptentwicklung
+- **Prototype-alpha** — Funktionen & Optimierung
+- **Alle, die beim Debuggen und beim Online-Testing mitgeholfen haben**
+
 Diese Open-Source-Projekte werden verwendet:
 
 - [HarmonyLib](https://github.com/pardeike/Harmony) — Framework zur Laufzeit-Codeänderung
@@ -175,3 +179,4 @@ Die wichtigsten Regeln:
 - ❌ Keine geschlossene Verwendung auf privaten Servern
 - ✅ Die ursprünglichen Autoren müssen genannt werden
 
+---
